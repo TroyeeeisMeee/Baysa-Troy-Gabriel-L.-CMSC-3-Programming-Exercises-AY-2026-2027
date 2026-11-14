@@ -1,0 +1,177 @@
+/* 1. ELEMENT SELECTOR #1 (Category: Background & Text/Font) */
+body {
+    background-color: #f4f6f9;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* 1. ELEMENT SELECTOR #2 (Category: Box Model/Layout) */
+hr {
+    border: 1px solid #191d1f;
+    margin-bottom: 20px;
+}
+
+/* 2. CLASS SELECTOR (Category: Box Model/Layout) */
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* 3. ID SELECTOR (Category: Text/Font) */
+#main-title {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* 4. GROUP SELECTOR (Category: Color) */
+b, strong {
+    color: #191d1f;
+}
+
+/* 5. DESCENDANT SELECTOR (Category: Text/Font) */
+p a {
+    color: #191d1f;
+    text-decoration: underline;
+}
+
+/* 6. PSEUDO-CLASS SELECTOR (Category: Color) */
+a:hover {
+    color: #1c5980;
+}
+
+
+/* ===========================================================
+   LAB 7 DUNGAGS
+   =========================================================== */
+
+/* 7. PAGE NAV — basic layout for the new jump-link bar */
+.page-nav {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.page-nav a {
+    text-decoration: none;
+}
+
+
+/* 8. LINK & BUTTON PSEUDO-CLASSES (Category: Color / Interaction)
+   Covers the link states the lab asks for, plus the poll's
+   submit/disabled buttons. */
+a:link {
+    color: #191d1f;
+}
+
+a:visited {
+    color: #8e44ad;
+}
+
+a:active {
+    color: #e67e22;
+}
+
+button {
+    padding: 6px 14px;
+    margin-right: 8px;
+    border: 1px solid #191d1f;
+    border-radius: 6px;
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #191d1f;
+    color: #ffffff;
+}
+
+button:focus {
+    outline: 2px solid #e67e22;
+}
+
+button:disabled {
+    background-color: #dddddd;
+    color: #888888;
+    border-color: #bbbbbb;
+    cursor: not-allowed;
+}
+
+
+/* 9. INPUT PSEUDO-CLASSES (Category: Interaction)
+   Applies to the "Quick Poll" radio buttons. */
+input:checked {
+    accent-color: #191d1f;
+}
+
+input:required {
+    outline: 2px solid #e67e22;
+    outline-offset: 2px;
+}
+
+input:valid {
+    accent-color: #27ae60;
+}
+
+input:invalid {
+    accent-color: #c0392b;
+}
+
+
+/* 10. LOCATION PSEUDO-CLASS (Category: Color / Layout)
+   Highlights whichever section was just jumped to from .page-nav. */
+section:target {
+    background-color: #fff6e0;
+    border-left: 4px solid #e67e22;
+    padding-left: 12px;
+    border-radius: 4px;
+}
+
+
+/* 11. PSEUDO-ELEMENTS (Category: Text/Font & Color)
+   Drop-cap style opener, a bold lead-in line, and a custom
+   highlight color when text on the page is selected. */
+#about p::first-letter {
+    font-size: 2.2em;
+    font-weight: bold;
+    color: #191d1f;
+    margin-right: 2px;
+}
+
+#hobbies p::first-line {
+    font-weight: bold;
+}
+
+::selection {
+    background-color: #191d1f;
+    color: #ffffff;
+}
+
+
+/* 12. ATTRIBUTE SELECTORS (Category: Color)
+   Tells apart the different kinds of links in the "Things I'm
+   currently into" list without adding extra classes by hand. */
+a[download] {
+    font-weight: bold;
+    color: #27ae60;
+}
+
+a[href^="https"] {
+    padding: 1px 4px;
+    border-radius: 3px;
+    background-color: #eef6fb;
+}
+
+a[href$=".pdf"] {
+    text-decoration: none;
+}
+
+a[href*="fandom"] {
+    color: #8e44ad;
+}
+
+input[type="radio"] {
+    cursor: pointer;
+}
